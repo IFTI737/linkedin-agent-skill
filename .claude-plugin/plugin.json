@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-agent",
+  "description": "Eleven Claude skills that run your LinkedIn with you: posts from 21 hook formulas in your voice, comments, replies, a profile score out of 100, a weekly plan, DMs, inbox sorting, carousels, repurposing, audits, and the humanizer, which strips AI tells and scores every draft on five checks. Nothing is posted without your yes.",
+  "version": "2.0.0",
+  "author": {
+    "name": "pedrambuilds",
+    "url": "https://github.com/pedrambuilds"
+  },
+  "homepage": "https://github.com/pedrambuilds/linkedin-agent-skill",
+  "repository": "https://github.com/pedrambuilds/linkedin-agent-skill",
+  "license": "MIT",
+  "keywords": ["linkedin", "posts", "writing", "humanizer", "social", "marketing"]
+}

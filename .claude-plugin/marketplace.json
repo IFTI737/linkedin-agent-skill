@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "linkedin-agent-skill",
+  "description": "The LinkedIn agent skill pack for Claude, by pedrambuilds",
+  "owner": {
+    "name": "pedrambuilds",
+    "url": "https://github.com/pedrambuilds"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-agent",
+      "description": "Eleven Claude skills that run your LinkedIn with you, including the humanizer, which strips AI tells and scores every draft on five checks.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/pedrambuilds/linkedin-agent-skill"
+    }
+  ]
+}
