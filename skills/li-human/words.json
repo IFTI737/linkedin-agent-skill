@@ -1,5 +1,5 @@
 {
-  "about": "The humanizer's word lists. 'swap' replaces a word or phrase with a plain one and keeps its capital letters. 'cut' deletes a filler phrase and tidies the sentence around it. 'watch' only counts toward SLOP DENSITY and gets named in the score. Everything here counts toward SLOP DENSITY. If you use one of these words on purpose, delete it from the list.",
+  "about": "The humanizer's word lists. 'swap' replaces a word or phrase with a plain one and keeps its capital letters. 'cut' deletes a filler phrase and tidies the sentence around it. 'watch' only counts toward SLOP DENSITY and gets named in the score. Everything here counts toward SLOP DENSITY. If you use one of these words on purpose, delete it from the list. Words with an everyday meaning too (foster parents, a dog harness, unlock the door, he boasts about) sit in watch, not swap: they count against SLOP DENSITY but are never rewritten blindly.",
   "swap": {
     "delve into": "look at",
     "delves into": "looks at",
@@ -33,9 +33,6 @@
     "embark on": "start",
     "embarked on": "started",
     "embarking on": "starting",
-    "foster": "build",
-    "fosters": "builds",
-    "fostering": "building",
     "elevate": "raise",
     "elevates": "raises",
     "elevating": "raising",
@@ -44,11 +41,6 @@
     "empowering": "helping",
     "harness the power of": "use",
     "unlock the power of": "use",
-    "harness": "use",
-    "harnessing": "using",
-    "unlock": "open up",
-    "unlocks": "opens up",
-    "unlocking": "opening up",
     "streamline": "simplify",
     "streamlines": "simplifies",
     "streamlining": "simplifying",
@@ -107,7 +99,6 @@
     "resonated with": "landed with",
     "spearhead": "lead",
     "spearheaded": "led",
-    "boasts": "has",
     "commence": "start",
     "commenced": "started"
   },
@@ -152,6 +143,15 @@
     "thrilled to",
     "humbled to",
     "excited to share",
-    "excited to announce"
+    "excited to announce",
+    "foster",
+    "fosters",
+    "fostering",
+    "harness",
+    "harnessing",
+    "unlock",
+    "unlocks",
+    "unlocking",
+    "boasts"
   ]
 }

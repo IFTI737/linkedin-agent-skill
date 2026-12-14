@@ -52,15 +52,30 @@ pixels (4:5) per page.
 Write one HTML file with a `<section>` per slide, each `width:1080px;
 height:1350px; page-break-after:always`, no page margins, one accent colour,
 and no text smaller than 28px (it's read on phones). If the project has its
-own brand colours or fonts, use those. Then print it to PDF, for example:
+own brand colours or fonts, use those.
 
-```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer \
-  --print-to-pdf=carousel.pdf carousel.html
+The page size has to be set in the CSS too, or the browser prints on Letter or
+A4 paper and crops every slide:
+
+```css
+@page { size: 1080px 1350px; margin: 0; }
+html, body { margin: 0; }
 ```
 
-Any HTML-to-PDF tool the user already has works too. Open the PDF and check
-every page before handing it over.
+Then print it to PDF, for example:
+
+```bash
+# Mac
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer \
+  --print-to-pdf=carousel.pdf carousel.html
+# Linux: the same flags with google-chrome, chromium or chromium-browser
+# Windows: the same flags with "C:\Program Files\Google\Chrome\Application\chrome.exe"
+```
+
+With Playwright, use `page.pdf({ path: 'carousel.pdf', printBackground: true,
+preferCSSPageSize: true })`. Any HTML-to-PDF tool the user already has works
+too. Open the PDF and check every page before handing it over: each one should
+be 4:5, with nothing cut off at the bottom.
 
 ## What you hand back
 

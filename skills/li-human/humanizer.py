@@ -383,12 +383,22 @@ def main(argv):
         print(__doc__.strip())
         return 2
     cmd, args = argv[0], argv[1:]
+    out_path = None
+    if cmd == 'clean' and '-o' in args:
+        i = args.index('-o')
+        if i + 1 >= len(args):
+            print('humanizer: -o needs a file name, e.g. -o post.txt', file=sys.stderr)
+            return 2
+        out_path = args[i + 1]
+        args = args[:i] + args[i + 2:]
+    if not args:
+        print(f'humanizer: give a file to {cmd}, e.g. {cmd} draft.txt', file=sys.stderr)
+        return 2
+    for a in args:
+        if a != '-' and not os.path.isfile(a):
+            print(f'humanizer: no such file: {a}', file=sys.stderr)
+            return 2
     if cmd == 'clean':
-        out_path = None
-        if '-o' in args:
-            i = args.index('-o')
-            out_path = args[i + 1]
-            args = args[:i] + args[i + 2:]
         before = read(args[0])
         after, report = clean(before)
         if out_path:

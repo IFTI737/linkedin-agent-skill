@@ -39,7 +39,8 @@ Mix these, never the same kind two days running:
 | **Offer** | every other week | what they sell, said plainly |
 
 For each post: the kind, the angle taken from this week's real events, and
-the hook number from `li-post/hooks.json`. An angle, not a topic: "AI" is a
+the hook number from `hooks.json` in the li-post skill folder (usually
+`~/.claude/skills/li-post/hooks.json`). An angle, not a topic: "AI" is a
 topic, "the client who caught our AI draft because of one em dash" is a post.
 
 ## Times
