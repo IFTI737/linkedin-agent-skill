@@ -38,7 +38,8 @@ pieces means the source is thin, and so would the posts be. Say so.
 One piece becomes one post, and every post must make sense to someone who
 never saw the original. Never write "as I said in my latest video".
 
-Give each post a hook from `li-post/hooks.json`, a different one each time:
+Give each post a hook from `hooks.json` in the li-post skill folder (usually
+`~/.claude/skills/li-post/hooks.json`), a different one each time:
 five posts with the same shape look mass-produced. Put the strongest claim
 first, the moment midweek, and the how-it-works post last.
 

@@ -38,7 +38,10 @@ purpose, take it out of the file.
    ellipsis becomes three dots, and bullet characters become hyphens.
 3. **Stock words.** "Delve into" becomes "look at", "leverage" becomes "use",
    "seamless" becomes "clean", and about a hundred more. Capital letters are
-   kept and links are left alone.
+   kept and links are left alone. Words that also have a plain everyday
+   meaning (foster, harness, unlock, boasts) are only counted, never swapped,
+   so "foster parents" and "a dog harness" survive. If the score names one
+   used the AI way ("foster a culture"), rewrite that sentence yourself.
 4. **Filler.** "In today's fast-paced world", "it's worth noting that", "let
    that sink in" and the like are cut, and the sentence is tidied up after.
 
